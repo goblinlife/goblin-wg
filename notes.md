@@ -37,7 +37,7 @@ When working with the responses from the API, keep these nuances in mind:
    ```python
    # DO THIS:
    response = await client.wows_account_info(region="na", account_id=12345)
-   player = response["12345"] 
+   player = response["12345"]
    ```
 2. **Lists vs Dictionaries:** Search endpoints (e.g., `wows_account_list`, `wows_clans_list`) typically return flat `list`s of objects. Info endpoints return nested `dict`s.
 3. **PvP Stats vs Global Stats:** When pulling account statistics (`player.statistics`), the top-level `.battles` represents ALL lifetime battles including Co-Op. To calculate Random Battle winrates, you must pull from the nested `pvp` structure:

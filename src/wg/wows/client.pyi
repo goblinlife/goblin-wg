@@ -1,8 +1,8 @@
 """
 ---
-game_version: 15.8.0
-updated_at: 2026-10-01T01:07:53.720268
-fetch_date: Thu, 01 Oct 2026 05:07:52 GMT
+game_version: 15.9.0
+updated_at: 2026-10-29T06:52:32.837024
+fetch_date: Thu, 29 Oct 2026 10:52:32 GMT
 content_language: en
 ---
 """

@@ -34,9 +34,9 @@ class AttrDict(dict):
         try:
             return super().__getitem__(item)
         except KeyError:
-            if isinstance(item, int) and str(item) in self:
+            if isinstance(item, int) and super().__contains__(str(item)):
                 return super().__getitem__(str(item))
-            if isinstance(item, str) and item.isdigit() and int(item) in self:
+            if isinstance(item, str) and item.isdigit() and super().__contains__(int(item)):
                 return super().__getitem__(int(item))
             raise
 
@@ -49,9 +49,9 @@ class AttrDict(dict):
     def __contains__(self, item):
         if super().__contains__(item):
             return True
-        if isinstance(item, int) and str(item) in self:
+        if isinstance(item, int) and super().__contains__(str(item)):
             return True
-        if isinstance(item, str) and item.isdigit() and int(item) in self:
+        if isinstance(item, str) and item.isdigit() and super().__contains__(int(item)):
             return True
         return False
 
